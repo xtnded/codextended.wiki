@@ -34,5 +34,5 @@ set sv_screenshotURL            // URL for submitting player screenshots
 
 ### Download & screenshots
 
-For more information on downloads, check []
-For more information on configuring screenshots, check []
+For more information on downloads, check https://github.com/riicchhaarrd/codextended/wiki/WWW-Download-(for-1.1x)  
+For more information on configuring screenshots, check https://github.com/riicchhaarrd/codextended/wiki/Screenshots-(for-1.1x)
