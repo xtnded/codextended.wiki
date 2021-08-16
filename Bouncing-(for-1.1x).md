@@ -1,0 +1,1 @@
+To enable bouncing, use `set x_cl_bounce 1`.
