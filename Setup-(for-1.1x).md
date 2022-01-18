@@ -28,6 +28,8 @@ set x_authorize 0		// Validate CD keys? (use 1 for cracked server)
 set x_contents -1		// Contents type for players. Use 32 to disable collision.
 set sv_fov_min 80               // Minimum FOV players can set
 set sv_fov_max 100              // Maximum FOV players can set
+set sv_fps_min 30               // Minimum FPS players can set
+set sv_fps_max 333              // Maximum FPS players can set
 set sv_wwwBaseURL               // URL for downloading mods
 set sv_screenshotURL            // URL for submitting player screenshots
 ```
