@@ -1,6 +1,6 @@
 ## Dependencies
 
-`$ sudo dpkg --add-architecture i386 && sudo apt update -y`
+`$ sudo dpkg --add-architecture i386 && sudo apt update -y`<br>
 `$ sudo apt install build-essential nasm libz-dev:i386 libssl-dev:i386 gcc-multilib -y`
 
 Optional (If you need support for MySQL):<br>
