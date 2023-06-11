@@ -1,11 +1,11 @@
 ## Dependencies
 
-`$ sudo apt-get install build-essential`  
-`$ sudo apt-get install nasm`  
-`$ sudo apt-get install libz-dev:i386`  
-`$ sudo apt-get install libssl-dev:i386`  
-`$ sudo apt-get install gcc-multilib`  
-`$ sudo apt install libmariadbclient-dev:i386` (optional, MySQL)  
+`$ sudo dpkg --add-architecture i386 && sudo apt update -y`
+`$ sudo apt install build-essential nasm libz-dev:i386 libssl-dev:i386 gcc-multilib -y`
+
+Optional (If you need support for MySQL):<br>
+
+`$ sudo apt install libmysql++-dev:i386`
 
 ## Building
 
