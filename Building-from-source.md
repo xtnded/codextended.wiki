@@ -13,7 +13,7 @@ Optional (If you need support for MySQL):<br>
 `$ cd codextended/src`<br>
 `$ bash build.sh -d`<br>
 
-You should now have a `codextended.so` file in your `../bin` folder.
+You should now have `codextended.so, codextended_unsafe.so` files in your `../bin` folder.
 
 ### Build script flags
 
@@ -27,4 +27,4 @@ You should now have a `codextended.so` file in your `../bin` folder.
 
 The 1.1x part of source code is private. If you wish to add your own features, while preserving 1.1x support, add your features with a pull request so we can include them in the next official release.
 
-Optionally you can contact me at [@dftd](https://github.com/dftd) and I could build it with your private changes.
+Optionally, you can contact me at [@Prawy](https://github.com/PrawyCoD1), and I could build it with your private changes.
