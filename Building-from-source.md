@@ -5,7 +5,7 @@
 
 Optional (If you need support for MySQL):<br>
 
-`$ sudo apt install libmariadb-dev:i386'
+`$ sudo apt install libmariadb-dev:i386`
 
 ## Building
 
