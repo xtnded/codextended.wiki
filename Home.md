@@ -10,5 +10,3 @@
 - [Bouncing](https://github.com/xtnded/codextended/wiki/Bouncing-(for-1.1x))
 
 **[Building from source](https://github.com/riicchhaarrd/codextended/wiki/Building-from-source)**
-
-test
