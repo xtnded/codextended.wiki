@@ -32,6 +32,8 @@ set sv_fps_min 30               // Minimum FPS players can set
 set sv_fps_max 333              // Maximum FPS players can set
 set sv_wwwBaseURL               // URL for downloading mods
 set sv_screenshotURL            // URL for submitting player screenshots
+set sv_fastDownload 1           // Makes slow download system faster
+set sv_downloadNotifications 1  // Enables notifications of which file is currently downloaded
 ```
 
 ### Download & screenshots
