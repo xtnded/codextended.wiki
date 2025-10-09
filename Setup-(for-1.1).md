@@ -20,4 +20,5 @@ set x_nopbots 1			// Use altered bot movements?
 set x_spectator_noclip 0	// Allow spectators to go through walls?
 set x_authorize 0		// Validate CD keys? (use 1 for cracked server)
 set x_contents -1		// Contents type for players. Use 32 to disable collision.
+set g_resetSlide (0/1) [default:0] // Fix for sliding after taking damage.
 ```
